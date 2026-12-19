@@ -1,5 +1,7 @@
 # HyperFrames MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-charlielz-hyperframes-mcp-fc9a5862/badge.svg)](https://www.tensorblock.co/mcp/servers/github-charlielz-hyperframes-mcp-fc9a5862)
+
 Hosted [Model Context Protocol](https://modelcontextprotocol.io/) server for **HyperFrames** — generate images and video straight from Claude, Cursor, VS Code or any other MCP client. No install, no local process: you connect to a URL and authenticate with an API key.
 
 > **Name note:** this is the hosted service at [hyperframes.net](https://hyperframes.net). It is not HeyGen's HyperFrames Studio (hyperframes.studio) and not the open-source `hyperframes` renderer. [What each one does](https://hyperframes.net/blog/is-hyperframes-free).
